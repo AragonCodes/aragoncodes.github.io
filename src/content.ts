@@ -74,7 +74,7 @@ const en: Content = {
           'Mapped every field, filter and sort across the client, the monolith and the new services, and turned the gaps into a plan that several engineers could work on in parallel.',
           'Designed the listing API and query: keyset pagination instead of OFFSET, and EXISTS-based visibility filtering.',
           'Shipped the client change behind feature flags and ran shadow reads against the new path, ramping from 1% to 100% of organisations while comparing results and latency.',
-          'Cut over, then deleted the old endpoints.',
+          'Cut over, removed the old code path from the client and moved the remaining callers off the legacy endpoint.',
         ],
         metrics: [
           { value: '4x', label: 'faster dashboard load (P90 950 ms → 250 ms)' },
@@ -245,7 +245,7 @@ const de: Content = {
           'Alle Felder, Filter und Sortierungen über Client, Monolith und neue Services hinweg abgeglichen und die Lücken in einen Plan übersetzt, an dem mehrere Engineers parallel arbeiten konnten.',
           'API und Abfrage entworfen: Keyset-Pagination statt OFFSET und Sichtbarkeitsfilter auf Basis von EXISTS.',
           'Die Client-Änderung hinter Feature Flags ausgeliefert und Shadow Reads gegen den neuen Pfad gefahren, von 1 % bis 100 % der Organisationen, mit Vergleich von Ergebnissen und Latenz.',
-          'Umgestellt und anschließend die alten Endpunkte gelöscht.',
+          'Umgestellt, den alten Codepfad im Client entfernt und die übrigen Aufrufer vom alten Endpunkt abgezogen.',
         ],
         metrics: [
           { value: '4x', label: 'schnelleres Laden des Dashboards (P90 950 ms → 250 ms)' },
