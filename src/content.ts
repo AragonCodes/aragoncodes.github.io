@@ -71,7 +71,7 @@ const en: Content = {
         context:
           "The dashboard's board listing was served by a legacy Java monolith and slowed down as organisations grew. I led its migration to Kotlin microservices backed by PostgreSQL.",
         did: [
-          'Mapped every field, filter and sort across the client, the monolith and the new services, and turned the gaps into a 100-ticket plan that several engineers could work on in parallel.',
+          'Mapped every field, filter and sort across the client, the monolith and the new services, and turned the gaps into a plan that several engineers could work on in parallel.',
           'Designed the listing API and query: keyset pagination instead of OFFSET, and EXISTS-based visibility filtering.',
           'Shipped the client change behind feature flags and ran shadow reads against the new path, ramping from 1% to 100% of organisations while comparing results and latency.',
           'Cut over, then deleted the old endpoints.',
@@ -109,7 +109,7 @@ const en: Content = {
         id: 'status',
         title: 'A status system, demo-ready in a week',
         context:
-          'Product needed boards to carry a status for an upcoming launch, with demos scheduled for the following week. I was the engineering DRI.',
+          'Product needed boards to carry a status for an upcoming launch, with demos scheduled for the following week. I led the engineering.',
         did: [
           'Proposed a generic key-value tag model instead of a one-off status field, so later features could reuse it.',
           'Exposed it over REST for writes, gRPC for listings and Pub/Sub events for other services, using a transactional outbox.',
@@ -150,7 +150,7 @@ const en: Content = {
       { title: 'Measure, then decide', body: 'I put numbers on a change before and after it ships. Sometimes the numbers say not to ship.' },
       { title: 'Roll out gradually', body: 'Feature flags, shadow traffic and parity tests come first. The cut-over should be the boring part.' },
       { title: 'Write it down first', body: 'An RFC with alternatives and trade-offs gets better decisions and faster reviews than a pull request does.' },
-      { title: 'Finish the job', body: 'A migration is done when the old path is deleted. I have removed 26,000+ lines of legacy code that way.' },
+      { title: 'Finish the job', body: 'A migration is done when the old path is deleted. Retiring old endpoints and flags, I have removed 26,000+ lines of legacy code in three years.' },
       { title: 'AI as a multiplier', body: 'I use Claude Code daily for design, tests and review. Writing a test suite went from 1–2 days to under an hour, and I teach the workflows to my team.' },
     ],
   },
@@ -242,7 +242,7 @@ const de: Content = {
         context:
           'Die Board-Liste des Dashboards wurde von einem alten Java-Monolithen ausgeliefert und wurde mit wachsenden Organisationen immer langsamer. Ich habe die Migration auf Kotlin-Microservices mit PostgreSQL geleitet.',
         did: [
-          'Alle Felder, Filter und Sortierungen über Client, Monolith und neue Services hinweg abgeglichen und die Lücken in einen Plan mit 100 Tickets übersetzt, an dem mehrere Engineers parallel arbeiten konnten.',
+          'Alle Felder, Filter und Sortierungen über Client, Monolith und neue Services hinweg abgeglichen und die Lücken in einen Plan übersetzt, an dem mehrere Engineers parallel arbeiten konnten.',
           'API und Abfrage entworfen: Keyset-Pagination statt OFFSET und Sichtbarkeitsfilter auf Basis von EXISTS.',
           'Die Client-Änderung hinter Feature Flags ausgeliefert und Shadow Reads gegen den neuen Pfad gefahren, von 1 % bis 100 % der Organisationen, mit Vergleich von Ergebnissen und Latenz.',
           'Umgestellt und anschließend die alten Endpunkte gelöscht.',
@@ -280,7 +280,7 @@ const de: Content = {
         id: 'status',
         title: 'Ein Status-System, in einer Woche demo-fähig',
         context:
-          'Für einen anstehenden Launch sollten Boards einen Status tragen können. Die Demos waren für die Folgewoche angesetzt, und ich war als Engineering DRI verantwortlich.',
+          'Für einen anstehenden Launch sollten Boards einen Status tragen können. Die Demos waren für die Folgewoche angesetzt, und ich habe die technische Umsetzung geleitet.',
         did: [
           'Statt eines einmaligen Statusfelds ein generisches Key-Value-Tag-Modell vorgeschlagen, das spätere Features wiederverwenden können.',
           'Bereitgestellt über REST für Schreibzugriffe, gRPC für Listen und Pub/Sub-Events für andere Services, mit Transactional Outbox.',
@@ -321,7 +321,7 @@ const de: Content = {
       { title: 'Erst messen, dann entscheiden', body: 'Ich belege eine Änderung mit Zahlen, bevor und nachdem sie live geht. Manchmal sagen die Zahlen: nicht ausliefern.' },
       { title: 'Schrittweise ausrollen', body: 'Zuerst kommen Feature Flags, Shadow Traffic und Paritätstests. Die eigentliche Umstellung soll der langweilige Teil sein.' },
       { title: 'Erst aufschreiben', body: 'Ein RFC mit Alternativen und Abwägungen führt zu besseren Entscheidungen und schnelleren Reviews als ein Pull Request.' },
-      { title: 'Die Arbeit zu Ende bringen', body: 'Eine Migration ist fertig, wenn der alte Pfad gelöscht ist. So habe ich über 26.000 Zeilen Legacy-Code entfernt.' },
+      { title: 'Die Arbeit zu Ende bringen', body: 'Eine Migration ist fertig, wenn der alte Pfad gelöscht ist. Beim Abschalten alter Endpunkte und Flags habe ich in drei Jahren über 26.000 Zeilen Legacy-Code entfernt.' },
       { title: 'KI als Verstärker', body: 'Ich nutze Claude Code täglich für Design, Tests und Reviews. Eine Test-Suite zu schreiben dauert statt 1–2 Tagen weniger als eine Stunde, und ich gebe die Workflows an mein Team weiter.' },
     ],
   },

@@ -137,7 +137,7 @@ export function App({ lang }: { lang: Lang }) {
         </section>
 
         <section id="about" className="about">
-          <img src="/img/kevin.jpg" alt={t.about.photoAlt} width="138" height="138" loading="lazy" />
+          <img src="/img/kevin.jpg" alt={t.about.photoAlt} width="220" height="220" loading="lazy" />
           <div>
             <h2>{t.about.title}</h2>
             {t.about.paragraphs.map((p) => (
